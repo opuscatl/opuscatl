@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 200" width="840" height="200" role="img" aria-label="opuscatl">
+  <defs>
+    <pattern id="dotGridLight" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#d1d5db" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="199" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <rect x="1" y="1" width="838" height="198" rx="11.5" fill="url(#dotGridLight)"/>
+
+  <text x="56" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="32" font-weight="600" letter-spacing="-0.5" fill="#111827">opuscatl</text>
+  <text x="56" y="116" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#6b7280">cs &amp; ai undergrad · building practical tools</text>
+
+  <line x1="56" y1="138" x2="220" y2="138" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="56" y="158" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="0.4" fill="#9ca3af">notes / scripts / experiments</text>
+
+  <g transform="translate(650, 48)" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+    <path d="M 38 96 C 24 88 20 68 24 50 L 32 18 L 54 36 C 64 33 76 33 86 36 L 108 18 L 116 50 C 120 68 116 88 102 96 C 84 106 56 106 38 96 Z"/>
+    <path d="M 52 66 Q 55 62 58 66"/>
+    <path d="M 82 66 Q 85 62 88 66"/>
+    <path d="M 67 74 L 70 77 L 73 74"/>
+    <path d="M 28 74 L 12 71"/>
+    <path d="M 27 80 L 14 82"/>
+    <path d="M 112 74 L 128 71"/>
+    <path d="M 113 80 L 126 82"/>
+  </g>
+</svg>
